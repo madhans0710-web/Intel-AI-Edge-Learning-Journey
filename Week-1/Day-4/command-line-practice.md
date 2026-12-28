@@ -93,13 +93,9 @@ type Documents\edge-learning.txt
 
 I practised creating directories, navigating folders, creating files, displaying file contents, copying files, and renaming files using Command Prompt.
 
-## Evidence
-
-- [ ] Screenshot of directory creation
-- [ ] Screenshot of file creation
-- [ ] Screenshot of copy and rename operations
-- [ ] Screenshot of additional practice
 
 ## Status
 
 Basic exercises completed. Additional exercises should be marked complete only after performing them.
+
+
